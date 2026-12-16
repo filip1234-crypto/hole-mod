@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "holeinthewall",
+  "version": "${version}",
+  "name": "Hole In The Wall",
+  "description": "Minigierka Hole in the Wall z ogromna pula unikalnych ksztaltow bez powtarzania!",
+  "authors": [
+    "Gracz"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.holeinthewall.HoleInTheWallMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
