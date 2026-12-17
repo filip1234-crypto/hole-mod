@@ -60,10 +60,15 @@ public class HoleInTheWallMod implements ModInitializer {
                 GameSession session = entry.getValue();
                 session.tick();
                 if (!session.isActive()) {
-                    it.remove();
-                }
-            }
-        });
+                    it.remove();        });
+
+        GorillaMechanicsAddon.register();
+        GorillaBlocks.register();
+    }
+
+                
+                        
+        
     }
 
     private int startGame(ServerPlayerEntity player, GameModeType mode) {
