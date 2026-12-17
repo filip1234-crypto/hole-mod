@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "holeinthewall",
+  "version": "${version}",
+  "name": "Hole in the Wall",
+  "description": "Hole in the Wall mod with Gorilla Tag mechanics.",
+  "authors": ["filip1234-crypto"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.holeinthewall.HoleInTheWallMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
